@@ -1,0 +1,5 @@
+# Not part of the "Source code" archives of a release
+.gitattributes export-ignore
+.github export-ignore
+package.json export-ignore
+tools export-ignore
