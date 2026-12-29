@@ -31,9 +31,12 @@ Sketchize is free to use.
 
 ## License
 
-- The Sketchize wireframing sheets are licensed under the [SIL OFL 1.1](http://scripts.sil.org/OFL)
-- Sketchize's code is licensed under the [MIT License](https://opensource.org/licenses/mit-license.html/)
-- The Sketchize documentation is licensed under the [CC BY 3.0 License](http://creativecommons.org/licenses/by/3.0/)
+The sheets are free under the [Sketchize Free License](LICENSE).
+
+- Print them, change them and use them in any work, paid work included.
+- Share them with anyone, for free and under the same license. Credit Sketchize, link to the license and say if you changed them.
+- **You may not sell the sheets themselves**, with or without credit: not blank, not changed, not as files, not printed, and not inside something you sell.
+- Whatever you draw on a sheet is yours and needs no credit.
 
 ## Contact
 
